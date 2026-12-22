@@ -1,14 +1,10 @@
 class Solution {
+    public int winner(int n, int k){
+        if(n == 1) return 0;
+        return (winner(n - 1, k) + k) % n;
+    }
+
     public int findTheWinner(int n, int k) {
-        ArrayList<Integer> frnds = new ArrayList<>();
-        for(int i = 1; i <= n; i++){
-            frnds.add(i);
-        }
-        int index = 0;
-        while(frnds.size() > 1){
-            index = (index + k - 1) % frnds.size();
-            frnds.remove(index);
-        }
-        return frnds.get(0);
+        return winner(n, k) + 1;
     }
 }
