@@ -11,6 +11,7 @@
 | [0875-koko-eating-bananas](https://github.com/Mohana009/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Mohana009/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Mohana009/Leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Mohana009/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1991-find-the-middle-index-in-array](https://github.com/Mohana009/Leetcode/tree/master/1991-find-the-middle-index-in-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Mohana009/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Prefix Sum
@@ -52,6 +53,7 @@
 | [0641-design-circular-deque](https://github.com/Mohana009/Leetcode/tree/master/0641-design-circular-deque) |
 | [0649-dota2-senate](https://github.com/Mohana009/Leetcode/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/Mohana009/Leetcode/tree/master/0933-number-of-recent-calls) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Mohana009/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Mohana009/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Data Stream
 |  |
@@ -60,6 +62,7 @@
 ## Simulation
 |  |
 | ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Mohana009/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Mohana009/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Greedy
 |  |
@@ -91,6 +94,7 @@
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/Mohana009/Leetcode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Mohana009/Leetcode/tree/master/0206-reverse-linked-list) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Mohana009/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Binary Search
 |  |
 | ------- |
@@ -101,6 +105,7 @@
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Mohana009/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Mohana009/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Hash Table
 |  |
 | ------- |
